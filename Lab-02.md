@@ -11,8 +11,8 @@ versionCode 1 < dev
 versionName "1.0" < ลูกค้าเห็น
 testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner" < 
 
-buildTypes < มันคือการเข้ารหัสให้โค้ดอ่านไม่รู้เรื่อง ป้องกันการรีคอมไพล์ 'proguard-rules.pro' เลยต้องหาโพรการ์ด
-เป็นชื่อที่ไม่รู้เรื่องเลย
+buildTypes < มันคือการเข้ารหัสให้โค้ดอ่านไม่รู้เรื่อง ป้องกันการรีคอมไพล์ 'proguard-rules.pro' 
+เลยต้องหาโพรการ์ดเป็นชื่อที่ไม่รู้เรื่องเลย
 
 dependencies
 compile fileTree < ไว้ใส่โมดูล
