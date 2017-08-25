@@ -4,13 +4,17 @@
 - login with fb, tw
 - post to fb, tw
 - แสดงข้อมูลได้ (ให้ดึงข้อมูลจากข้างนอกมาด้วย)
-*download Dryrun เอาไว้รันโค้ด
+* download Dryrun เอาไว้รันโค้ด
 
 
 # GUI Architecture of Android
 
 Single thread (Main Thread or UI Thread) : 1 Android มี 1 Thread เข้าคิวไม่ได้ทำงานพร้อมกัน
-*เขียนโค้ดยังไงก็ได้ห้ามให้ code catch อย่าให้มันปิดตัวเอง กระทบผู้ใช้
+* เขียนโค้ดยังไงก็ได้ห้ามให้ code catch อย่าให้มันปิดตัวเอง กระทบผู้ใช้
+
+## Background Thread
+เอา Blocking Operation ไปทำงานด้านหลังได้ผลลัพธ์แล้วค่อยเอากลับมาข้างหน้า ระวัง data ที่ทำงานเสร็จแล้ว
+จะมาแสดงผิดหน้า
 
 Event-driven
 แต่ละ event จะเข้าคิวไว้ Event-driven จะหยิบมันมาทำทีละอัน
@@ -42,6 +46,7 @@ Android > Tools > Android > Layout Inspector
 ```
 
 ```
-Android device will refresh 60time/s
+Android device will refresh 60time/s (every 16ms)
 ```
+Background Thread
 
