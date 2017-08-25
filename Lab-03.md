@@ -1,14 +1,14 @@
 # PROJECT
-`
+
 คิดหัวข้อ และรายละเอียดฟังชัน
 - login with fb, tw
 - post to fb, tw
 - แสดงข้อมูลได้ (ให้ดึงข้อมูลจากข้างนอกมาด้วย)
 *download Dryrun เอาไว้รันโค้ด
-`
+
 
 # GUI Architecture of Android
-`
+
 Single thread (Main Thread or UI Thread) : 1 Android มี 1 Thread เข้าคิวไม่ได้ทำงานพร้อมกัน
 *เขียนโค้ดยังไงก็ได้ห้ามให้ code catch อย่าให้มันปิดตัวเอง กระทบผู้ใช้
 
@@ -24,7 +24,7 @@ View : เอาข้อมูลจาก data มาแสดงผม มี
  เทียบกับเครื่ิองคอม มันเปิิดเองไม่ได้จะเกิดได้ต้องมี event ซึ่งก็คือเรา extent from Android.view
  leaf node จะเป็นส่วนที่ผู้ใช้งานเห็น
 Controller : ดักจับ event ต่าง ๆ จากผู้ใช้งาน ไปบอกให้ view แสดงผล
-`
+
 
 `
 Andriod Home
