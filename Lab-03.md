@@ -26,7 +26,7 @@ View : เอาข้อมูลจาก data มาแสดงผม มี
 Controller : ดักจับ event ต่าง ๆ จากผู้ใช้งาน ไปบอกให้ view แสดงผล
 
 
-`
+```
 Andriod Home
 cd /Users/student/Library/Android/sdk
 ls
@@ -34,14 +34,14 @@ cd tools
 cd bin
 ./uiautomatorviewer
 ช่วยดู UI
-`
+```
 
-`
+```
 UI / Layout Inspector
 Android > Tools > Android > Layout Inspector
-`
+```
 
-`
+```
 Android device will refresh 60time/s
-`
+```
 
