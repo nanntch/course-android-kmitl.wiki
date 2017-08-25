@@ -1,3 +1,7 @@
+# HW
+1. วาด Dot จุดเคลื่อนที่ได้
+2. Dot ตามจำนวนการกดปุ่ม
+
 # PROJECT
 
 คิดหัวข้อ และรายละเอียดฟังชัน
@@ -15,6 +19,9 @@ Single thread (Main Thread or UI Thread) : 1 Android มี 1 Thread เข้�
 ## Background Thread
 เอา Blocking Operation ไปทำงานด้านหลังได้ผลลัพธ์แล้วค่อยเอากลับมาข้างหน้า ระวัง data ที่ทำงานเสร็จแล้ว
 จะมาแสดงผิดหน้า
+### Asynchronous Techniques
+
+* Orio ถ้ารันนานๆ มันจะตัดทิ้ง แก้ปัญหาแบตต่ำของ android
 
 Event-driven
 แต่ละ event จะเข้าคิวไว้ Event-driven จะหยิบมันมาทำทีละอัน
@@ -29,7 +36,14 @@ View : เอาข้อมูลจาก data มาแสดงผม มี
  leaf node จะเป็นส่วนที่ผู้ใช้งานเห็น
 Controller : ดักจับ event ต่าง ๆ จากผู้ใช้งาน ไปบอกให้ view แสดงผล
 
+# Android View
+## Widgets
+ส่วนที่ผู้ใช้งานเห็น Display on Screen
+## Container Views
+ตู้ของ view ข้างในก็จะมี view เยอะเลย ไม่ได้แสดงผล
 
+
+# MORE
 ```
 Andriod Home
 cd /Users/student/Library/Android/sdk
@@ -48,5 +62,19 @@ Android > Tools > Android > Layout Inspector
 ```
 Android device will refresh 60time/s (every 16ms)
 ```
-Background Thread
+
+```
+### แหล่ง lib ของ Android
+awesome android
+android arsenal
+```
+
+#STRING
+alt + enter ตรง text > Extract Resource มันจะเปลี่ยนเป็น str ให้
+check > command + click
+แก้ปัญหาเปลี่ยนภาษาจะได้ไม่ต้องทำทุกภาษา
+
+```
+Call back = listener in JAVA
+```
 
