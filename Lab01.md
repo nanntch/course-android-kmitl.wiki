@@ -1,13 +1,13 @@
 # การส่งงาน
-> git clone https://github.com/nanntch/course-android-kmitl.git 
-Clone ลงมาไว้บนเครื่อง เพื่อลาก file เข้า git hub
+``
+git clone https://github.com/nanntch/course-android-kmitl.git 
 git status
 git add .
 git commit -m "Your message"
 git push origin master
+``
 
-
-### Lecture 
+# Lecture 
 ```
 PWA : Progressive Application React Native
 
