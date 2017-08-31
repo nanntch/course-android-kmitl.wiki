@@ -1,9 +1,7 @@
+# gradle : project
+'com.android.tools.build:gradle:2.3.3' < อิงตามเวอร์ชันของ ADStudio
 
-### gradle : project
-
-`'com.android.tools.build:gradle:2.3.3' < อิงตามเวอร์ชันของ ADStudio`
-
-### gradle : Module - app
+# gradle : Module - app
 ```
 minSdkVersion 15 < โปรเจคจะรันได้ต่ำสุดที่ sdk 15
 targetSdkVersion 26 < ต่อให้ api มากกว่านี้ก็จะทดสอบได้มากสุดถึงเวอร์ชัน 26 นี้ 
@@ -28,7 +26,7 @@ Inflated เข้ามาเพื่อแสดงผล
 View group เอาวิวที่เป็นปุ่ม เท็กส์ไปอยู่รวมกัน
 ```
 
-### UI
+# UI
 ```
 ACTION main ทุกแอพควรจะมี ตามใจเราออกแบบ เหมือน navigatin bar เราควรจะมีขอบแบบนี้ 
 
