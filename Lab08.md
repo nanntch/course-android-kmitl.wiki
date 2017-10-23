@@ -52,6 +52,7 @@ Formal Change Request
 ```
 
 
+
 ## LECTURE 2
 **Good Document**
 ```
@@ -71,6 +72,7 @@ Testing  ไม่ควรอยู่ใกล้ช่วงส่งมอ�
 Discuss -> Deliver -> Develop
 ```
 ![ATDD](https://unmesh.files.wordpress.com/2013/08/atdd.png) <br>
+
 
 
 ## LECTURE 3
@@ -154,3 +156,4 @@ button.perform(click());
 //Check
 textView.check(matches(withText("test")));
 ```
+![](https://cdn-images-1.medium.com/max/1600/0*QsjyBXQBFXUcvwMY.png)
