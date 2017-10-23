@@ -157,3 +157,4 @@ button.perform(click());
 textView.check(matches(withText("test")));
 ```
 ![](https://cdn-images-1.medium.com/max/1600/0*QsjyBXQBFXUcvwMY.png)
+![](https://cdn-images-1.medium.com/max/800/1*AbEfynbbIl_QOi9NaJyunA.png)
