@@ -94,5 +94,8 @@ unit เทสส่วนงานแต่ละคลาสแต่ละเ
 gradlew tasks: มี task อะไรให้ใช้งานบ้าง
 gradlew testDebugUnitTest: หาtestDebugUnitTest แสดงชื่อเทสเคสด้วย มันเป็นรีพอร์ต
 
-
 ```
+
+Ref:[code smells](https://sourcemaking.com/refactoring/smells)<br>
+Ref:[Refactoring](https://sourcemaking.com/refactoring)<br>
+Ref:[Design Pattern](https://sourcemaking.com/design_patterns)<br>
